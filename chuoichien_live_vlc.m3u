@@ -1,21 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="chuoichien-1565541-1" tvg-name="[18:00] kudrivka vs metalist 1925 kharkiv" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125806_a20946c7.png",[18:00] kudrivka vs metalist 1925 kharkiv (Luồng 1) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1651155-1" tvg-name="[06:20] Bucaramanga vs Deportivo Cali - VĐQG Colombia" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133533_2eb7128c.png",[06:20] Bucaramanga vs Deportivo Cali - VĐQG Colombia (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1565541-2" tvg-name="[18:00] kudrivka vs metalist 1925 kharkiv" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125806_a20946c7.png",[18:00] kudrivka vs metalist 1925 kharkiv (Luồng 2) [M3U8]
+https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-1651155-2" tvg-name="[06:20] Bucaramanga vs Deportivo Cali - VĐQG Colombia" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133533_2eb7128c.png",[06:20] Bucaramanga vs Deportivo Cali - VĐQG Colombia (Luồng 2) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://tg1f0gr4uqmtt8y41hcjw8yzdnpjufiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8?wsSession=442c60c39cd28b4486073bc5-179604255111701&wsIPSercert=36d690ceee14833de88270134e62a01c&wsBindIP=2&wsserid=1168202392933970899
-#EXTINF:-1 tvg-id="chuoichien-999813-1" tvg-name="[18:00] tp h ch minh vs xmls thanh ha" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125806_a20946c7.png",[18:00] tp h ch minh vs xmls thanh ha (Luồng 1) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-999813-2" tvg-name="[18:00] tp h ch minh vs xmls thanh ha" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125806_a20946c7.png",[18:00] tp h ch minh vs xmls thanh ha (Luồng 2) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://tg1f0gr4uqmtt8y41hcjw8yzdnpjufiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8?wsSession=442c60c39cd28b4486073bc5-179604254855125&wsIPSercert=36d690ceee14833de88270134e62a01c&wsBindIP=2&wsserid=1168202392933970899
+https://tg1h1gr4uqmtt8y41hcjagyzdkcjpc7tssa3ogw3dkmufctusk5mbxbtse5o.100ycdn.com/gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8?wsSession=547633c8f463437c1a7c22c0-179617275112014&wsIPSercert=f8a1490a12087961cf9762cbc4a351b2&wsBindIP=2&wsserid=1168259296636511195
