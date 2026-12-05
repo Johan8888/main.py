@@ -1,37 +1,25 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="chuoichien-1647402-1" tvg-name="[11:00] FC Anyang vs Gwangju FC - K League 1" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png",[11:00] FC Anyang vs Gwangju FC - K League 1 (Luồng 1) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1557503-1" tvg-name="[21:00] Manchester United vs Coventry - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125607_c0e38448.png",[21:00] Manchester United vs Coventry - Ngoại Hạng Anh (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
-https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1647402-2" tvg-name="[11:00] FC Anyang vs Gwangju FC - K League 1" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png",[11:00] FC Anyang vs Gwangju FC - K League 1 (Luồng 2) [M3U8]
+https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-1557503-2" tvg-name="[21:00] Manchester United vs Coventry - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125607_c0e38448.png",[21:00] Manchester United vs Coventry - Ngoại Hạng Anh (Luồng 2) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
-https://tg1k0gr4uqmtt8y41hcjsgyzdnpb3fiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8?wsSession=d53a9cb5991ac2c93982a66e-179644826956094&wsIPSercert=257e4a44773d0c4a4a4cb446603a7549&wsBindIP=2&wsserid=1168283319030924262
-#EXTINF:-1 tvg-id="chuoichien-997522-1" tvg-name="[11:00] Gunma Bank Green Wings W vs Hisamitsu Springs W - SV.League W" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png",[11:00] Gunma Bank Green Wings W vs Hisamitsu Springs W - SV.League W (Luồng 1) [M3U8]
+https://tg1k1gr4uqmtt8y41hcjagyzdkcjpc7tssa3ogw3dkmufctusk5mbxbtse5o.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8?wsSession=8ca4e11ff612870f15427920-179648266788188&wsIPSercert=f711763a62656054c6ce1269cb61c152&wsBindIP=2&wsserid=1168195251501065244
+#EXTINF:-1 tvg-id="chuoichien-1550224-1" tvg-name="[21:00] Monza vs Como - Serie A" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125607_c0e38448.png",[21:00] Monza vs Como - Serie A (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-997522-2" tvg-name="[11:00] Gunma Bank Green Wings W vs Hisamitsu Springs W - SV.League W" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png",[11:00] Gunma Bank Green Wings W vs Hisamitsu Springs W - SV.League W (Luồng 2) [M3U8]
+https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-1550224-2" tvg-name="[21:00] Monza vs Como - Serie A" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125607_c0e38448.png",[21:00] Monza vs Como - Serie A (Luồng 2) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
-https://tg1k0gr4uqmtt8y41hcjsgyzdnpb3fiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8?wsSession=1da815c5e19da6e19542e60d-179644826920461&wsIPSercert=257e4a44773d0c4a4a4cb446603a7549&wsBindIP=2&wsserid=1168283407512358315
-#EXTINF:-1 tvg-id="chuoichien-999819-1" tvg-name="[11:00] Okayama Seagulls W vs Himeji Victorina W - SV.League W" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png",[11:00] Okayama Seagulls W vs Himeji Victorina W - SV.League W (Luồng 1) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
-https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-999819-2" tvg-name="[11:00] Okayama Seagulls W vs Himeji Victorina W - SV.League W" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png",[11:00] Okayama Seagulls W vs Himeji Victorina W - SV.League W (Luồng 2) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
-https://tg1k0gr4uqmtt8y41hcjsgyzdnpb3fiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8?wsSession=f063630c6939e819a5989d2d-179644826957126&wsIPSercert=257e4a44773d0c4a4a4cb446603a7549&wsBindIP=2&wsserid=1168270715633502867
+https://tg1k1gr4uqmtt8y41hcjagyzdkcjpc7tssa3ogw3dkmufctusk5mbxbtse5o.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8?wsSession=7af4d1a06f5e206420ef56aa-179648266807879&wsIPSercert=f711763a62656054c6ce1269cb61c152&wsBindIP=2&wsserid=1168195329517191416
