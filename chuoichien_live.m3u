@@ -1,7 +1,25 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="chuoichien-1570476-1" tvg-name="[03:00] Barcelona vs Celta Vigo - La Liga" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",[03:00] Barcelona vs Celta Vigo - La Liga [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-997716-1" tvg-name="[11:00] Gunma Bank Green Wings W vs Hisamitsu Springs W - SV.League W" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png",[11:00] Gunma Bank Green Wings W vs Hisamitsu Springs W - SV.League W (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
+https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-997716-2" tvg-name="[11:00] Gunma Bank Green Wings W vs Hisamitsu Springs W - SV.League W" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png",[11:00] Gunma Bank Green Wings W vs Hisamitsu Springs W - SV.League W (Luồng 2) [M3U8]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-reconnect=true
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
+https://tg1l0gr4uqmtt8y41hcjzgazdnc3ofiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8?wsSession=18eb08fde1d37b6a89ddcb28-179653321672152&wsIPSercert=88f2438c15ed13ff258c9342d004b2e4&wsBindIP=2&wsserid=1168041136565896200
+#EXTINF:-1 tvg-id="chuoichien-991015-1" tvg-name="[11:00] Okayama Seagulls W vs Himeji Victorina W - SV.League W" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png",[11:00] Okayama Seagulls W vs Himeji Victorina W - SV.League W (Luồng 1) [M3U8]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-reconnect=true
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
+https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-991015-2" tvg-name="[11:00] Okayama Seagulls W vs Himeji Victorina W - SV.League W" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png",[11:00] Okayama Seagulls W vs Himeji Victorina W - SV.League W (Luồng 2) [M3U8]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-reconnect=true
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
+https://tg1l0gr4uqmtt8y41hcjzgazdnc3ofiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8?wsSession=a069a7445696f8e83e5d5764-179653321661874&wsIPSercert=88f2438c15ed13ff258c9342d004b2e4&wsBindIP=2&wsserid=1168214359412300697
