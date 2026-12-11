@@ -1,7 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="chuoichien-992164-1" tvg-name="[09:00] Cruz Azul vs Guadalajara Chivas - VĐQG Mexico" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133409_6f6ed437.png",[09:00] Cruz Azul vs Guadalajara Chivas - VĐQG Mexico [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-999612-1" tvg-name="[05:07] Talleres Cordoba vs Boca Juniors - Argentina Primera" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132724_efcbb625.png",[05:07] Talleres Cordoba vs Boca Juniors - Argentina Primera (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
-https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/120.0.0.0%20Safari/537.36&Referer=https://fhd-01.cctvsignal.xyz/
+https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/120.0.0.0%20Safari/537.36&Referer=https://fhd-01.cctvsignal.xyz/
+#EXTINF:-1 tvg-id="chuoichien-999612-2" tvg-name="[05:07] Talleres Cordoba vs Boca Juniors - Argentina Primera" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132724_efcbb625.png",[05:07] Talleres Cordoba vs Boca Juniors - Argentina Primera (Luồng 2) [M3U8]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-reconnect=true
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
+https://tg1q1gr3uomttgr31hcji8rzdgp3pc7tssa3ogw3dkmufctusk5mbxbtse5o.100ycdn.com/gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8?wsSession=cf5ac05aaf1ebec25c14b304-179702895733476&wsIPSercert=605e7900045ab65e2ca9adb51d383349&wsBindIP=2&wsserid=1172665344093863948|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/120.0.0.0%20Safari/537.36&Referer=https://fhd-01.cctvsignal.xyz/
