@@ -1,11 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="chuoichien-1649461-1" tvg-name="[15:00] Udon Banjan United vs Rayong FC - League Cup" group-title="Bóng đá" tvg-logo="https://media.api-sports.io/football/teams/27279.png",[15:00] Udon Banjan United vs Rayong FC - League Cup (Luồng 1) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-992164-1" tvg-name="[09:00] Cruz Azul vs Guadalajara Chivas - VĐQG Mexico" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133409_6f6ed437.png",[09:00] Cruz Azul vs Guadalajara Chivas - VĐQG Mexico [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1649461-2" tvg-name="[15:00] Udon Banjan United vs Rayong FC - League Cup" group-title="Bóng đá" tvg-logo="https://media.api-sports.io/football/teams/27279.png",[15:00] Udon Banjan United vs Rayong FC - League Cup (Luồng 2) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://tg1p0gr4uqmtt8y41hcjzgrzdrcbofiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8?wsSession=e1a532ee9dd3730f3be267db-179689372970535&wsIPSercert=4b823676de91f28843d874289d25a46d&wsBindIP=2&wsserid=1168140817802830791
+https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
