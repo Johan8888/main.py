@@ -1,31 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="chuoichien-1557510-1" tvg-name="[02:00] Crystal Palace vs Manchester United - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_3a5b60eb.png",[02:00] Crystal Palace vs Manchester United - Ngoại Hạng Anh (Luồng 1) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1557510-2" tvg-name="[02:00] Crystal Palace vs Manchester United - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_3a5b60eb.png",[02:00] Crystal Palace vs Manchester United - Ngoại Hạng Anh (Luồng 2) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://tg1s1gr4uqmtt8y41hcjs8rzdrptpc7tssa3ogw3dkmufctusk5mbxbtse5o.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8?wsSession=1d5d4c7679b3b4ab9b748754-179719443459125&wsIPSercert=020ce2df13a06d09e8d9dfe4c5a0d05a&wsBindIP=2&wsserid=1172580915179712404
-#EXTINF:-1 tvg-id="chuoichien-1550234-1" tvg-name="[02:00] Napoli vs AC Milan - Serie A" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_3a5b60eb.png",[02:00] Napoli vs AC Milan - Serie A (Luồng 1) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1550234-2" tvg-name="[02:00] Napoli vs AC Milan - Serie A" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_3a5b60eb.png",[02:00] Napoli vs AC Milan - Serie A (Luồng 2) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://tg1s1gr4uqmtt8y41hcjs8rzdrptpc7tssa3ogw3dkmufctusk5mbxbtse5o.100ycdn.com/gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8?wsSession=f3221ab5c8025cf583c47f69-179719443443218&wsIPSercert=020ce2df13a06d09e8d9dfe4c5a0d05a&wsBindIP=2&wsserid=1172580915182858196
-#EXTINF:-1 tvg-id="chuoichien-1570490-1" tvg-name="[02:00] Real Madrid vs Osasuna - La Liga" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_3a5b60eb.png",[02:00] Real Madrid vs Osasuna - La Liga (Luồng 1) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1622877-1" tvg-name="[15:30] Pesik Kuningan vs Arema FC - VĐQG Indonesia" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20260913_083928_2f3084b2.png",[15:30] Pesik Kuningan vs Arema FC - VĐQG Indonesia (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1570490-2" tvg-name="[02:00] Real Madrid vs Osasuna - La Liga" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_3a5b60eb.png",[02:00] Real Madrid vs Osasuna - La Liga (Luồng 2) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1622877-2" tvg-name="[15:30] Pesik Kuningan vs Arema FC - VĐQG Indonesia" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20260913_083928_2f3084b2.png",[15:30] Pesik Kuningan vs Arema FC - VĐQG Indonesia (Luồng 2) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://tg1s1gr4uqmtt8y41hcjs8rzdrptpc7tssa3ogw3dkmufctusk5mbxbtse5o.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8?wsSession=1d5d4c7679b3b4ab9b748754-179719443403745&wsIPSercert=020ce2df13a06d09e8d9dfe4c5a0d05a&wsBindIP=2&wsserid=1172580915179712404
+https://tg1t1gr4uqmtt8y41hcjagyzdkcjpc7tssa3ogw3dkmufctusk5mbxbtse5o.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8?wsSession=54cbff11dddf36b239840b82-179723985837380&wsIPSercert=e05a6d76fe4bd24282bbf9ae0bacf218&wsBindIP=2&wsserid=1168195329517191416
+#EXTINF:-1 tvg-id="chuoichien-1622876-1" tvg-name="[15:30] PSM Makassar vs Bhayangkara FC - VĐQG Indonesia" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20260913_083928_2f3084b2.png",[15:30] PSM Makassar vs Bhayangkara FC - VĐQG Indonesia (Luồng 1) [M3U8]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-reconnect=true
+https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-1622876-2" tvg-name="[15:30] PSM Makassar vs Bhayangkara FC - VĐQG Indonesia" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20260913_083928_2f3084b2.png",[15:30] PSM Makassar vs Bhayangkara FC - VĐQG Indonesia (Luồng 2) [M3U8]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-reconnect=true
+https://tg1t1gr4uqmtt8y41hcjagyzdkcjpc7tssa3ogw3dkmufctusk5mbxbtse5o.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8?wsSession=6e323443cec7a0db4455185b-179723985844308&wsIPSercert=e05a6d76fe4bd24282bbf9ae0bacf218&wsBindIP=2&wsserid=1168259294120458059
