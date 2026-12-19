@@ -1,41 +1,31 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="chuoichien-1575259-1" tvg-name="[21:30] Bayer Leverkusen vs Eintracht Frankfurt - Bundesliga" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125556_780bfce1.png",[21:30] Bayer Leverkusen vs Eintracht Frankfurt - Bundesliga (Luồng 1) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1550238-1" tvg-name="[02:45] AS Roma vs Juventus - Serie A" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125602_12e06f1d.png",[02:45] AS Roma vs Juventus - Serie A (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1575259-2" tvg-name="[21:30] Bayer Leverkusen vs Eintracht Frankfurt - Bundesliga" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125556_780bfce1.png",[21:30] Bayer Leverkusen vs Eintracht Frankfurt - Bundesliga (Luồng 2) [M3U8]
+https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-1550238-2" tvg-name="[02:45] AS Roma vs Juventus - Serie A" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125602_12e06f1d.png",[02:45] AS Roma vs Juventus - Serie A (Luồng 2) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://tg1y0gr3uomttgr31hcj18yzdnct1fiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8?wsSession=63f2bc6660a97346b0afe24d-179769712539016&wsIPSercert=cbb24d341b52c3d48ddfbeed228b30e1&wsBindIP=2&wsserid=1168243439525013454
-#EXTINF:-1 tvg-id="chuoichien-1557518-1" tvg-name="[21:30] Bournemouth vs Coventry - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125556_780bfce1.png",[21:30] Bournemouth vs Coventry - Ngoại Hạng Anh (Luồng 1) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1557518-2" tvg-name="[21:30] Bournemouth vs Coventry - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125556_780bfce1.png",[21:30] Bournemouth vs Coventry - Ngoại Hạng Anh (Luồng 2) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://tg1y0gr3uomttgr31hcj18yzdnct1fiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8?wsSession=093a95e8ca06e9e0e4aa7832-179769712555972&wsIPSercert=cbb24d341b52c3d48ddfbeed228b30e1&wsBindIP=2&wsserid=1168243256648389538
-#EXTINF:-1 tvg-id="chuoichien-1557522-1" tvg-name="[21:30] Leeds vs Fulham - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125556_780bfce1.png",[21:30] Leeds vs Fulham - Ngoại Hạng Anh (Luồng 1) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1557522-2" tvg-name="[21:30] Leeds vs Fulham - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125556_780bfce1.png",[21:30] Leeds vs Fulham - Ngoại Hạng Anh (Luồng 2) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://tg1y0gr3uomttgr31hcj18yzdnct1fiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8?wsSession=4b49ac25b5efe02f001354b2-179769712540049&wsIPSercert=cbb24d341b52c3d48ddfbeed228b30e1&wsBindIP=2&wsserid=1168243344279114758
-#EXTINF:-1 tvg-id="chuoichien-1557524-1" tvg-name="[21:30] Manchester City vs Hull City - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125556_780bfce1.png",[21:30] Manchester City vs Hull City - Ngoại Hạng Anh (Luồng 1) [M3U8]
+https://tg1y0gr4uqmtt8y41hcjsgyzdnpbafiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8?wsSession=191c94bf20fcfa0392886163-179771310678218&wsIPSercert=c426d4248124dda461c8f1b0b2e8a87b&wsBindIP=2&wsserid=1168231589594887503
+#EXTINF:-1 tvg-id="chuoichien-1570495-1" tvg-name="[02:45] Barcelona vs Real Sociedad - La Liga" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125602_12e06f1d.png",[02:45] Barcelona vs Real Sociedad - La Liga (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1557524-2" tvg-name="[21:30] Manchester City vs Hull City - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125556_780bfce1.png",[21:30] Manchester City vs Hull City - Ngoại Hạng Anh (Luồng 2) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1570495-2" tvg-name="[02:45] Barcelona vs Real Sociedad - La Liga" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125602_12e06f1d.png",[02:45] Barcelona vs Real Sociedad - La Liga (Luồng 2) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://tg1y0gr3uomttgr31hcj18yzdnct1fiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8?wsSession=104a66707cfe39e195158946-179769712525569&wsIPSercert=cbb24d341b52c3d48ddfbeed228b30e1&wsBindIP=2&wsserid=1168243256670410082
+https://tg1y0gr4uqmtt8y41hcjsgyzdnpbafiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8?wsSession=3088443f1ea2510480e47292-179771310656248&wsIPSercert=c426d4248124dda461c8f1b0b2e8a87b&wsBindIP=2&wsserid=1168231785641135723
+#EXTINF:-1 tvg-id="chuoichien-1653661-1" tvg-name="[02:45] Saint-Pierre Milizac vs Paris Saint Germain - Coupe de France" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125602_12e06f1d.png",[02:45] Saint-Pierre Milizac vs Paris Saint Germain - Coupe de France (Luồng 1) [M3U8]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-reconnect=true
+https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-1653661-2" tvg-name="[02:45] Saint-Pierre Milizac vs Paris Saint Germain - Coupe de France" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125602_12e06f1d.png",[02:45] Saint-Pierre Milizac vs Paris Saint Germain - Coupe de France (Luồng 2) [M3U8]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-reconnect=true
+https://tg1y0gr4uqmtt8y41hcjsgyzdnpbafiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8?wsSession=191c94bf20fcfa0392886163-179771310685868&wsIPSercert=c426d4248124dda461c8f1b0b2e8a87b&wsBindIP=2&wsserid=1168231589594887503
