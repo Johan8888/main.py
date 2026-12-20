@@ -1,51 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="chuoichien-1570496-1" tvg-name="[21:00] Celta Vigo vs Atletico Madrid - La Liga" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",[21:00] Celta Vigo vs Atletico Madrid - La Liga (Luồng 1) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1570496-2" tvg-name="[21:00] Celta Vigo vs Atletico Madrid - La Liga" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",[21:00] Celta Vigo vs Atletico Madrid - La Liga (Luồng 2) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://tg1z0gr3uomttgr31hcj18yzdnctufiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8?wsSession=c9fd46dfe9f05f5a3b02f6bd-179777940078913&wsIPSercert=6d25fe0ade905b6ad321cfd20a5ea532&wsBindIP=2&wsserid=1168243256610640109
-#EXTINF:-1 tvg-id="chuoichien-1557525-1" tvg-name="[21:00] Nottingham Forest vs Everton - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",[21:00] Nottingham Forest vs Everton - Ngoại Hạng Anh (Luồng 1) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1557525-2" tvg-name="[21:00] Nottingham Forest vs Everton - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",[21:00] Nottingham Forest vs Everton - Ngoại Hạng Anh (Luồng 2) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://tg1z0gr3uomttgr31hcj18yzdnctufiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8?wsSession=b0c2b67fd1b3dc6b103a81d7-179777937880194&wsIPSercert=6d25fe0ade905b6ad321cfd20a5ea532&wsBindIP=2&wsserid=1168243256601202660
-#EXTINF:-1 tvg-id="chuoichien-1575260-1" tvg-name="[21:00] SC Freiburg vs VfB Stuttgart - Bundesliga" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",[21:00] SC Freiburg vs VfB Stuttgart - Bundesliga (Luồng 1) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1575260-2" tvg-name="[21:00] SC Freiburg vs VfB Stuttgart - Bundesliga" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",[21:00] SC Freiburg vs VfB Stuttgart - Bundesliga (Luồng 2) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://tg1z0gr3uomttgr31hcj18yzdnctufiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8?wsSession=52f642db2f0099031d724e77-179777937877075&wsIPSercert=6d25fe0ade905b6ad321cfd20a5ea532&wsBindIP=2&wsserid=1168243256626369038
-#EXTINF:-1 tvg-id="chuoichien-1557526-1" tvg-name="[21:00] Sunderland vs Crystal Palace - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",[21:00] Sunderland vs Crystal Palace - Ngoại Hạng Anh (Luồng 1) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1550239-1" tvg-name="[02:45] Atalanta vs Napoli - Serie A" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125603_d3cec98d.png",[02:45] Atalanta vs Napoli - Serie A (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1557526-2" tvg-name="[21:00] Sunderland vs Crystal Palace - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",[21:00] Sunderland vs Crystal Palace - Ngoại Hạng Anh (Luồng 2) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1550239-2" tvg-name="[02:45] Atalanta vs Napoli - Serie A" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125603_d3cec98d.png",[02:45] Atalanta vs Napoli - Serie A (Luồng 2) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://tg1z0gr3uomttgr31hcj18yzdnctufiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8?wsSession=ca92491acc11d897e21eb4ff-179777937878742&wsIPSercert=6d25fe0ade905b6ad321cfd20a5ea532&wsBindIP=2&wsserid=1168243256620077470
-#EXTINF:-1 tvg-id="chuoichien-1550245-1" tvg-name="[21:00] Torino vs Cagliari - Serie A" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",[21:00] Torino vs Cagliari - Serie A (Luồng 1) [M3U8]
+https://tg1z0gr3uomttgr31hcj18yzdnctufiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8?wsSession=ca92491acc11d897e21eb4ff-179780022415143&wsIPSercert=72d01e7b188e4b84e7df5a6ec796fb3b&wsBindIP=2&wsserid=1168243256620077470
+#EXTINF:-1 tvg-id="chuoichien-1570497-1" tvg-name="[02:45] Deportivo La Coruna vs Real Madrid - La Liga" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125603_d3cec98d.png",[02:45] Deportivo La Coruna vs Real Madrid - La Liga (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1550245-2" tvg-name="[21:00] Torino vs Cagliari - Serie A" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",[21:00] Torino vs Cagliari - Serie A (Luồng 2) [M3U8]
+https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-1570497-2" tvg-name="[02:45] Deportivo La Coruna vs Real Madrid - La Liga" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125603_d3cec98d.png",[02:45] Deportivo La Coruna vs Real Madrid - La Liga (Luồng 2) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://tg1z0gr3uomttgr31hcj18yzdnctufiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8?wsSession=bc1b2c06f024ff3af9db05c9-179777937935381&wsIPSercert=6d25fe0ade905b6ad321cfd20a5ea532&wsBindIP=2&wsserid=1168243256623223254
+https://tg1z0gr3uomttgr31hcj18yzdnctufiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8?wsSession=c9fd46dfe9f05f5a3b02f6bd-179780022412551&wsIPSercert=72d01e7b188e4b84e7df5a6ec796fb3b&wsBindIP=2&wsserid=1168243256610640109
