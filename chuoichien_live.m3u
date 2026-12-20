@@ -1,13 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="chuoichien-1656656-1" tvg-name="[06:00] Once Caldas vs America de Cali - Cúp Colombia" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133535_9251abf9.png",[06:00] Once Caldas vs America de Cali - Cúp Colombia (Luồng 1) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1632140-1" tvg-name="[09:00] Wellington Phoenix W vs Brisbane Roar FC W - A-League Women" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133806_db6ab218.png",[09:00] Wellington Phoenix W vs Brisbane Roar FC W - A-League Women (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
-https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1656656-2" tvg-name="[06:00] Once Caldas vs America de Cali - Cúp Colombia" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133535_9251abf9.png",[06:00] Once Caldas vs America de Cali - Cúp Colombia (Luồng 2) [M3U8]
+https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-1632140-2" tvg-name="[09:00] Wellington Phoenix W vs Brisbane Roar FC W - A-League Women" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133806_db6ab218.png",[09:00] Wellington Phoenix W vs Brisbane Roar FC W - A-League Women (Luồng 2) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
-https://tg1y3gr3uomttgr31hcjagczdgmm8cpisgcbige41h3mrc71s4amacp1gh.100ycdn.com/gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8?wsSession=d51aa9c6c0b17770d4ac129e-179772364321781&wsIPSercert=ecaff45f0360fbbd4b42c2a28c2b9ce7&wsBindIP=2&wsserid=1168167351549924720
+https://tg1z4gr3uomttgr31hqbtfa5n435dpptuypj1gwzgk3d8cissn6ddctzy.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8?wsSession=cfed2a6675fddfb076b24a73-179773551711990&wsIPSercert=b1d2ea5e607829b3dee797ea9cfcec25&wsBindIP=2&wsserid=1168233226241637173
