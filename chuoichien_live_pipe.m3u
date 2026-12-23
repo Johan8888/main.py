@@ -1,25 +1,31 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="chuoichien-1655916-1" tvg-name="[15:30] Machida Zelvia vs Kashiwa Reysol - Cup Nhật" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134616_ea998238.png",[15:30] Machida Zelvia vs Kashiwa Reysol - Cup Nhật (Luồng 1) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1660710-1" tvg-name="[23:00] Al-Nassr vs Al-Ahli Jeddah - Super Cup" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png",[23:00] Al-Nassr vs Al-Ahli Jeddah - Super Cup [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/120.0.0.0%20Safari/537.36&Referer=https://fhd-01.cctvsignal.xyz/
-#EXTINF:-1 tvg-id="chuoichien-1655916-2" tvg-name="[15:30] Machida Zelvia vs Kashiwa Reysol - Cup Nhật" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134616_ea998238.png",[15:30] Machida Zelvia vs Kashiwa Reysol - Cup Nhật (Luồng 2) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1654402-1" tvg-name="[23:00] Galatasaray vs Muş Menderesspor - Cúp Thổ Nhĩ Kỳ" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png",[23:00] Galatasaray vs Muş Menderesspor - Cúp Thổ Nhĩ Kỳ (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
-https://tg220gr3uomttgr31hcj18yzdnctufiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8?wsSession=1391a621786df488c3de794e-179801787474361&wsIPSercert=57f4d872d2cff9e1733908b1d4b108af&wsBindIP=2&wsserid=1168243256635806390|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/120.0.0.0%20Safari/537.36&Referer=https://fhd-01.cctvsignal.xyz/
-#EXTINF:-1 tvg-id="chuoichien-1622896-1" tvg-name="[15:30] Persepam Madura Utd vs PSM Makassar - VĐQG Indonesia" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134616_ea998238.png",[15:30] Persepam Madura Utd vs PSM Makassar - VĐQG Indonesia (Luồng 1) [M3U8]
+https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/120.0.0.0%20Safari/537.36&Referer=https://fhd-01.cctvsignal.xyz/
+#EXTINF:-1 tvg-id="chuoichien-1654402-2" tvg-name="[23:00] Galatasaray vs Muş Menderesspor - Cúp Thổ Nhĩ Kỳ" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png",[23:00] Galatasaray vs Muş Menderesspor - Cúp Thổ Nhĩ Kỳ (Luồng 2) [M3U8]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-reconnect=true
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
+https://tg223gr3uomttgr31hcjagczdgmm8cpisgcbige41h3mrc71s4amacp1gh.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8?wsSession=f3f1df2c160bc723e1bea017-179805050483940&wsIPSercert=8e8e26cc87c027e7afb94d315d8081b1&wsBindIP=2&wsserid=1168167351547827516|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/120.0.0.0%20Safari/537.36&Referer=https://fhd-01.cctvsignal.xyz/
+#EXTINF:-1 tvg-id="chuoichien-1593376-1" tvg-name="[23:00] Olympiakos Piraeus vs AEK Athens FC - VĐQG Hy Lạp" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png",[23:00] Olympiakos Piraeus vs AEK Athens FC - VĐQG Hy Lạp (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/120.0.0.0%20Safari/537.36&Referer=https://fhd-01.cctvsignal.xyz/
-#EXTINF:-1 tvg-id="chuoichien-1622896-2" tvg-name="[15:30] Persepam Madura Utd vs PSM Makassar - VĐQG Indonesia" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134616_ea998238.png",[15:30] Persepam Madura Utd vs PSM Makassar - VĐQG Indonesia (Luồng 2) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1593376-2" tvg-name="[23:00] Olympiakos Piraeus vs AEK Athens FC - VĐQG Hy Lạp" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png",[23:00] Olympiakos Piraeus vs AEK Athens FC - VĐQG Hy Lạp (Luồng 2) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
-https://tg220gr3uomttgr31hcj18yzdnctufiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8?wsSession=3a23d0949ad03dc763d88691-179801787496744&wsIPSercert=57f4d872d2cff9e1733908b1d4b108af&wsBindIP=2&wsserid=1168243256629514822|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/120.0.0.0%20Safari/537.36&Referer=https://fhd-01.cctvsignal.xyz/
+https://tg223gr3uomttgr31hcjagczdgmm8cpisgcbige41h3mrc71s4amacp1gh.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8?wsSession=f3f1df2c160bc723e1bea017-179805050454079&wsIPSercert=8e8e26cc87c027e7afb94d315d8081b1&wsBindIP=2&wsserid=1168167351547827516|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/120.0.0.0%20Safari/537.36&Referer=https://fhd-01.cctvsignal.xyz/
