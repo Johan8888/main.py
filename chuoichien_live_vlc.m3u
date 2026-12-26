@@ -1,21 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="chuoichien-1622899-1" tvg-name="[15:30] Malut United vs Dewa United - VĐQG Indonesia" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20261020_043338_a9e747f0.png",[15:30] Malut United vs Dewa United - VĐQG Indonesia (Luồng 1) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1557530-1" tvg-name="[22:00] Everton vs Sunderland - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125548_7d798d13.png",[22:00] Everton vs Sunderland - Ngoại Hạng Anh [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1622899-2" tvg-name="[15:30] Malut United vs Dewa United - VĐQG Indonesia" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20261020_043338_a9e747f0.png",[15:30] Malut United vs Dewa United - VĐQG Indonesia (Luồng 2) [M3U8]
+https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-1557531-1" tvg-name="[22:00] Fulham vs Brighton - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125548_7d798d13.png",[22:00] Fulham vs Brighton - Ngoại Hạng Anh [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://tg251gr3uomttgr31hcji8rzdgp3pc7tssa3ogw3dkmufctusk5mbxbtse5o.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8?wsSession=efc27a657fa869c8d9c7e205-179827662202781&wsIPSercert=218bb75be4c180875d2626985edabe50&wsBindIP=2&wsserid=1172665350473402856
-#EXTINF:-1 tvg-id="chuoichien-1593726-1" tvg-name="[15:30] western sydney wanderers vs newcastle jets" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20261020_043338_a9e747f0.png",[15:30] western sydney wanderers vs newcastle jets (Luồng 1) [M3U8]
+https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-1557536-1" tvg-name="[22:00] Tottenham vs Bournemouth - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125548_7d798d13.png",[22:00] Tottenham vs Bournemouth - Ngoại Hạng Anh [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1593726-2" tvg-name="[15:30] western sydney wanderers vs newcastle jets" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20261020_043338_a9e747f0.png",[15:30] western sydney wanderers vs newcastle jets (Luồng 2) [M3U8]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-reconnect=true
-https://tg251gr3uomttgr31hcji8rzdgp3pc7tssa3ogw3dkmufctusk5mbxbtse5o.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8?wsSession=f566fa90f897c4477cda534c-179827662263668&wsIPSercert=218bb75be4c180875d2626985edabe50&wsBindIP=2&wsserid=1172665343356714795
+https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
