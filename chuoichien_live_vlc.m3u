@@ -1,11 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="chuoichien-1557529-1" tvg-name="[02:00] Crystal Palace vs Arsenal - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_3a5b60eb.png",[02:00] Crystal Palace vs Arsenal - Ngoại Hạng Anh (Luồng 1) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-1648234-1" tvg-name="[18:00] Warin Chamrap vs Romklao United - FA Cup" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132633_72f0bbb2.png",[18:00] Warin Chamrap vs Romklao United - FA Cup (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1557529-2" tvg-name="[02:00] Crystal Palace vs Arsenal - Ngoại Hạng Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_3a5b60eb.png",[02:00] Crystal Palace vs Arsenal - Ngoại Hạng Anh (Luồng 2) [M3U8]
+https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-1648234-2" tvg-name="[18:00] Warin Chamrap vs Romklao United - FA Cup" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132633_72f0bbb2.png",[18:00] Warin Chamrap vs Romklao United - FA Cup (Luồng 2) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://tg263gr3uomttgr31hcjagczdgmm8cpisgcbige41h3mrc71s4amacp1gh.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8?wsSession=f3f1df2c160bc723e1bea017-179839924653096&wsIPSercert=8e8e26cc87c027e7afb94d315d8081b1&wsBindIP=2&wsserid=1168167351547827516
+https://tg270gr4uqmtt8y41hcjsgyzdnpbafiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8?wsSession=3088443f1ea2510480e47292-179845442942256&wsIPSercert=c508f1ea8564c2d45c007dab0412fb4e&wsBindIP=2&wsserid=1168231785641135723
