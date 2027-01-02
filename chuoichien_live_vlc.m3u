@@ -1,11 +1,26 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="chuoichien-1563373-1" tvg-name="[00:30] Burnley vs Sheffield Utd - Hạng Nhất Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130848_b02bcef0.png",[00:30] Burnley vs Sheffield Utd - Hạng Nhất Anh (Luồng 1) [M3U8]
+#EXTINF:-1 tvg-id="chuoichien-999090-1" tvg-name="[07:30] detroit pistons vs orlando magic" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251112_233748_ad1d7422.png",[07:30] detroit pistons vs orlando magic (Luồng 1) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="chuoichien-1563373-2" tvg-name="[00:30] Burnley vs Sheffield Utd - Hạng Nhất Anh" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130848_b02bcef0.png",[00:30] Burnley vs Sheffield Utd - Hạng Nhất Anh (Luồng 2) [M3U8]
+https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-999090-2" tvg-name="[07:30] detroit pistons vs orlando magic" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251112_233748_ad1d7422.png",[07:30] detroit pistons vs orlando magic (Luồng 2) [M3U8]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://tg2b1gr3uomttgr31hcji8rzdrctpc7tssa3ogw3dkmufctusk5mbxbtse5o.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8?wsSession=efc27a657fa869c8d9c7e205-179883097576169&wsIPSercert=f4548850781d79faaa3af9ac018ba109&wsBindIP=2&wsserid=1172665350473402856
+https://tg2c0gr4uqmtt8y41hcjsgyzdnpjzfiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8?wsSession=a0a88d2549be43f23074f956-179885441046757&wsIPSercert=414741d001bd0e5d3a512895c8804f7b&wsBindIP=2&wsserid=1168283476624541134
+#EXTINF:-1 tvg-id="chuoichien-996344-1" tvg-name="[07:30] Houston Rockets vs Dallas Mavericks - NBA Nhà Nghề Mỹ" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251112_233748_ad1d7422.png",[07:30] Houston Rockets vs Dallas Mavericks - NBA Nhà Nghề Mỹ (Luồng 1) [M3U8]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-reconnect=true
+https://gckc0525.edgemaxcdn.org/live/chuoiminh/playlist.m3u8
+#EXTINF:-1 tvg-id="chuoichien-996344-2" tvg-name="[07:30] Houston Rockets vs Dallas Mavericks - NBA Nhà Nghề Mỹ" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251112_233748_ad1d7422.png",[07:30] Houston Rockets vs Dallas Mavericks - NBA Nhà Nghề Mỹ (Luồng 2) [M3U8]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-reconnect=true
+https://tg2c0gr4uqmtt8y41hcjsgyzdnpjzfiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoiminh/playlist.m3u8?wsSession=80bd3e0d25bd773f3960d8c2-179885440946803&wsIPSercert=414741d001bd0e5d3a512895c8804f7b&wsBindIP=2&wsserid=1168283323277558487
+#EXTINF:-1 tvg-id="chuoichien-991641-1" tvg-name="[07:30] Utah Jazz vs Boston Celtics - NBA Nhà Nghề Mỹ" group-title="Bóng đá" tvg-logo="https://media.chuoichientv.net/media/20251112_233748_ad1d7422.png",[07:30] Utah Jazz vs Boston Celtics - NBA Nhà Nghề Mỹ [M3U8]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-reconnect=true
+https://tg2c0gr4uqmtt8y41hcjsgyzdnpjzfiusg45dgy4urpjqci1gq3mpcfhgg3dq.100ycdn.com/gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8?wsSession=a0a88d2549be43f23074f956-179885440970372&wsIPSercert=414741d001bd0e5d3a512895c8804f7b&wsBindIP=2&wsserid=1168283476624541134
